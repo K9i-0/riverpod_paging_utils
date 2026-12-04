@@ -2,6 +2,9 @@
 
 A Flutter package that provides utilities for implementing pagination with Riverpod. It includes a generic `PagingHelperView` widget and mixins for page-based, offset-based, and cursor-based pagination.
 
+> [!NOTE]
+> This package is small on purpose: about 800 lines of hand-written code. If you would rather not add a dependency, or you need behavior that differs from what is here, copying the source into your app and adapting it is a good choice. The code is MIT licensed, and an AI coding tool can do the adaptation in minutes. The package stays maintained for those who prefer a ready-made dependency.
+
 ## Demo
 
 | <img src="https://raw.githubusercontent.com/K9i-0/riverpod_paging_utils/main/gifs/rpu_sample.gif" alt="riverpod_paging_utils_sample"> | <img src="https://raw.githubusercontent.com/K9i-0/riverpod_paging_utils/main/gifs/rpu_first_error.gif" alt="riverpod_paging_utils_first_error"> | <img src="https://raw.githubusercontent.com/K9i-0/riverpod_paging_utils/main/gifs/rpu_second_error.gif" alt="riverpod_paging_utils_second_error"> |
