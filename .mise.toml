@@ -1,4 +1,4 @@
 [tools]
 aapt2 = "latest"
-flutter = "3.50.2"
+flutter = "3.50.3"
 node = "22.16.0"
