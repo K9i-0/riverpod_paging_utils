@@ -27,7 +27,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   freezed: ^4.0.1
-  marionette_flutter: ^0.7.0
+  marionette_flutter: ">=0.7.0 <2.0.0"
   patrol: 4.12.0
   patrol_cli: 4.10.0
   patrol_mcp: 0.2.2
