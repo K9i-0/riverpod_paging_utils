@@ -11,8 +11,11 @@
     },
     "marionette": {
       "type": "stdio",
-      "command": "marionette_mcp",
-      "args": []
+      "command": "dart",
+      "args": [
+        "run",
+        "marionette_mcp@1.0.0"
+      ]
     },
     "patrol": {
       "type": "stdio",

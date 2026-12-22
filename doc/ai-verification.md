@@ -25,7 +25,6 @@ From the repository root:
 ```sh
 flutter pub get
 dart run melos bootstrap
-dart pub global activate marionette_mcp 0.7.0
 ```
 
 Root and example resolve as a Pub workspace. If annotations or generator
@@ -100,7 +99,7 @@ The official [Marionette CLI](https://marionette.leancode.co/docs/drive/) offers
 the same runtime actions when MCP tools are unavailable in the current session:
 
 ```sh
-dart pub global activate marionette_cli 0.7.0
+dart pub global activate marionette_cli 1.0.0
 marionette help-ai
 ```
 
